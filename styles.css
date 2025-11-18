@@ -1,0 +1,71 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+    background-color: #852424;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #3e4184;
+    border: 1px solid #1b9f5f;
+}
+
+.section {
+    border: 1px solid #3c4379;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.section h2 {
+    margin-top: 0;
+    border-bottom: 1px solid #5c1a1a;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+input[type="number"], input[type="file"] {
+    padding: auto;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+}
+
+.result-box {
+    border: 1px solid #bbbbbb;
+    padding: auto;
+    margin-top: 10px;
+    background-color: #eaf1ff;
+}
+
+.result-box p {
+    margin: 5px 0;
+}
+
+.error-box {
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid red;
+    background-color: #ffdddd;
+}
+
+.bmi-box {
+    background-color: #e6ffe6;
+    text-align: center;
+}
+
+.bmi-number {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.bmi-category {
+    font-weight: bold;
+}
